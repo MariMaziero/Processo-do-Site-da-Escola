@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Minha Escola</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header class="header-escola text-center position-relative mb-5">
+        <!-- Enfeite no header -->
+        <div class="enfeite header-enfeite"></div>
+        <img src="Imagem de introdução.jpg" alt="Foto da escola" class="banner-escola mb-3">
+        <div class="esquerda-conteudo">
+            <h1 class="display-4 text-white fst-italic fw-bold">Bem-vindo à Ana Franco!</h1>
+            <a href="#sobre" class="btn btn-primary btn-lg botao-inicio fw-semibold mt-3">Quero conhecer!</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Sobre a Escola -->
+        <section id="sobre" class="my-5 position-relative">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    <img src="logo.jpg" class="rounded-pill w-100" style="max-width:250px;" alt="Foto da escola">
+                </div>
+                <div class="col-md-8">
+                    <h2 class="text-orange mb-3">Sobre a Escola</h2>
+                    <p>Este ano nossa escola completa 11 anos! Nosso objetivo vai além de preparar os alunos para a faculdade: queremos formar cidadãos protagonistas de suas próprias vidas. Aqui, incentivamos cada aluno a descobrir e desenvolver seus talentos, mostrando que existem muitas oportunidades e caminhos além do ensino superior. Valorizamos o crescimento acadêmico, social e cultural, criando um ambiente seguro e inspirador para todos se destacarem e alcançarem seus objetivos.</p>
+                    <p>Nossa missão é proporcionar um ambiente seguro e estimulante, incentivando o desenvolvimento acadêmico,
+                        social e cultural de cada aluno.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Estrutura da Escola -->
+        <section id="estrutura" class="my-5">
+            <h2 class="mb-4">Estrutura da Escola</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3 text-center">
+                    <img src="sala.jpg" class="img-fluid rounded-4" alt="Sala de aula">
+                    <p class="mt-2">Salas de aula equipadas</p>
+                </div>
+                <div class="col-md-4 mb-3 text-center">
+                    <img src="quadra.jpg" class="img-fluid rounded-4" alt="Quadra esportiva">
+                    <p class="mt-2">Quadra esportiva</p>
+                </div>
+                <div class="col-md-4 mb-3 text-center">
+                    <img src="Biblioteca.jpg" class="img-fluid rounded-4" alt="Biblioteca">
+                    <p class="mt-2">Biblioteca equipada</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eventos e Atividades -->
+        <section id="eventos" class="my-5">
+            <h2 class="mb-4">Eventos e Atividades</h2>
+            <ul>
+                <li>Feira de Ciências anual</li>
+                <li>Jogos e campeonatos escolares</li>
+                <li>Apresentações culturais e de dança</li>
+                <li>Projetos de meio ambiente e sustentabilidade</li>
+            </ul>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" class="my-5 position-relative">
+            <!-- Enfeite na galeria -->
+            <div class="enfeite galeria-enfeite"></div>
+            <h2 class="mb-4">Galeria</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3 text-center">
+                    <img src="noite poética.jpg" class="img-fluid rounded-4" alt="Evento 1">
+                    <p class="mt-2">Noite Poética</p>
+                </div>
+                <div class="col-md-4 mb-3 text-center">
+                    <img src="torneio de debate.jpg" class="img-fluid rounded-4" alt="Evento 2">
+                    <p class="mt-2">Torneio de Debate</p>
+                </div>
+                <div class="col-md-4 mb-3 text-center">
+                    <img src="Feira de ciencias_n.jpg" class="img-fluid rounded-4" alt="Evento 3">
+                    <p class="mt-2">Feira de Ciências</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="my-5 position-relative">
+            <!-- Enfeite no contato -->
+            <div class="enfeite contato-enfeite"></div>
+            <h2 class="mb-4">Fale Conosco</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="nome" class="form-label">Nome</label>
+                    <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="Digite seu email">
+                </div>
+                <div class="mb-3">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="text-center p-4 bg-light">
+        <p>Acesse nossas redes sociais:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-facebook"></i>
+        <p class="mt-3">Emi Ana Franco Ensino Integral </p>
+    </footer>
+</body>
+
+</html>
